@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Vijayalaxmi Koli Portfolio</title>
+
+<!-- Bootstrap -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<!-- Google Font -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+button{
+    background-color: black;
+    width: 80px;
+}
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+.navbar{
+    backdrop-filter:blur(10px);
+    background:rgba(0,0,0,0.7)!important;
+}
+
+.navbar-brand{
+    font-weight:700;
+    color:#0dcaf0!important;
+}
+
+.nav-link{
+    color:white!important;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#0dcaf0!important;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero-img{
+    width:320px;
+    border-radius:50%;
+    border:5px solid #0dcaf0;
+    box-shadow:0 0 30px rgba(13,202,240,.5);
+}
+
+.btn-custom{
+    background:#0dcaf0;
+    color:white;
+    border:none;
+    border-radius:30px;
+    padding:12px 30px;
+}
+
+.btn-custom:hover{
+    background:#0aa2c0;
+    color:white;
+}
+
+.section-box{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:25px;
+    padding:40px;
+    margin:60px 0;
+    box-shadow:0 8px 30px rgba(0,0,0,.25);
+    transition:.4s;
+}
+
+.section-box:hover{
+    transform:translateY(-5px);
+}
+
+.section-title{
+    text-align:center;
+    font-weight:700;
+    margin-top:40px;
+    margin-bottom:60px;
+    position:relative;
+}
+
+.section-title::after{
+    content:"";
+    width:90px;
+    height:4px;
+    background:#0dcaf0;
+    position:absolute;
+    bottom:-10px;
+    left:50%;
+    transform:translateX(-50%);
+    border-radius:20px;
+}
+
+.custom-card{
+    background:white;
+    color:black;
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+    height:100%;
+}
+
+.custom-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(13,202,240,.4);
+}
+
+.icon-box{
+    width:80px;
+    height:80px;
+    margin:auto;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:35px;
+}
+
+.bg-blue{
+    background:linear-gradient(135deg,#0d6efd,#0dcaf0);
+}
+
+.bg-green{
+    background:linear-gradient(135deg,#198754,#20c997);
+}
+
+.bg-red{
+    background:linear-gradient(135deg,#dc3545,#fd7e14);
+}
+
+.progress{
+    height:10px;
+    border-radius:20px;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+<div class="container">
+<a class="navbar-brand" href="#">
+    vijayalaxmi Portfolio
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#Home">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#About">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#Skills">Skills</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#Education">Education</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#Projects">Projects</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#Certification">Certification</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="#Resume">Resume</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#Contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- HOME -->
+
+<section id="Home" class="hero">
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h5 class="text-info">
+Hello, I'm
+</h5>
+
+
+<h1 class="display-3 fw-bold">
+vijayalaxmi koli
+</h1>
+
+<h4 class="text-info">
+Simple Web Developer &  Student
+</h4>
+
+<p class="lead">
+Creating modern, responsive and user-friendly websites.
+</p>
+
+<a href="#Contact" class="btn btn-custom">
+Contact Me
+</a>
+
+</div>
+
+<div class="col-lg-6 text-center mt-5 mt-lg-0">
+
+<img src="image/icon.jpg"
+alt="Prachi"
+class="hero-img img-fluid">
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="About">
+<div class="container">
+
+<div class="section-box">
+
+<h2 class="section-title">
+About Me
+</h2>
+
+<div class="row align-items-center">
+
+<div class="col-lg-4 text-center">
+
+<img src="image/pro_photo.jpg"
+width="220"
+class="rounded-circle border border-4 border-info img-fluid">
+
+</div>
+
+<div class="col-lg-8">
+
+<p class="lead">
+I am a Diploma student in Electronics and Telecommunication Engineering.
+I am enjoy creating beautiful websites
+using HTML, CSS, Bootstrap and JavaScript. 
+</p>
+
+
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="Skills">
+<div class="container">
+
+<div class="section-box">
+
+<h2 class="section-title">
+Skills
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="custom-card p-4 text-center">
+
+<div class="icon-box bg-blue">
+<i class="bi bi-code-slash"></i>
+</div>
+
+<h4 class="mt-3">
+Frontend
+</h4>
+
+<p>
+HTML, CSS, Bootstrap, JavaScript
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="custom-card p-4 text-center">
+
+<div class="icon-box bg-green">
+<i class="bi bi-cpu"></i>
+</div>
+
+<h4 class="mt-3">
+Programming
+</h4>
+
+<p>
+Python, C, Embedded C
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="custom-card p-4 text-center">
+
+<div class="icon-box bg-red">
+<i class="bi bi-motherboard"></i>
+</div>
+
+<h4 class="mt-3">
+Electronics
+</h4>
+
+<p>
+Circuit Design & Embedded Systems
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+
+<section id="Education">
+<div class="container">
+
+<div class="section-box">
+
+<h2 class="section-title">
+Education
+</h2>
+
+<div class="custom-card p-4">
+
+<h3 class="text-primary">
+Shivaji Polytechnic College, Sangola
+</h3>
+
+<h5>
+Diploma in Electronics & Telecommunication Engineering
+</h5>
+
+<p>
+2nd year completed: May 2026
+</p>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="Projects">
+<div class="container">
+
+<div class="section-box">
+
+<h2 class="section-title">
+Projects
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="custom-card p-4 text-center">
+
+<div class="icon-box bg-blue">
+<i class="bi bi-calculator"></i>
+</div>
+
+<h5 class="mt-3">
+ Calculator
+</h5>
+<p>
+HTML,JavaScript,CSS
+</p>
+
+
+<a href="calculator_.html" target="_blank" class="btn btn-custom mt-3">
+ View 
+</a>
+
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="custom-card p-4 text-center">
+
+<div class="icon-box bg-green">
+<i class="bi bi-table"></i>
+</div>
+
+<h5 class="mt-3">
+Registrastion Form
+</h5>
+
+<p>
+HTML, CSS, JavaScript
+</p>
+<a href="Image/registrastion.png" target="_blank" class="btn btn-custom mt-3">
+<i class="bi bi-registration form"></i> View 
+</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="custom-card p-4 text-center">
+
+<div class="icon-box bg-red">
+<i class="bi bi-tv"></i>
+</div>
+
+<h5 class="mt-3">
+Equipment
+</h5>
+
+<p>
+HTML,CSS,JavaScript
+</p>
+<a href="Equipment.html"  target="_blank" class="btn btn-custom mt-3">
+<i class="bi bi-equipment"></i> View 
+</a>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- CERTIFICATION -->
+
+<section id="Certification">
+<div class="container">
+
+<div class="section-box">
+
+<h2 class="section-title">
+Certifications
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="custom-card p-4 text-center">
+
+<h4 class="text-success">
+C Programming
+</h4>
+
+<p>
+Completed Three day's Workshope.
+</p>
+
+<a href="image/c.jpg"  target="_blank" class="btn btn-custom mt-3">
+<i class="bi bi-equipment"></i> View 
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="custom-card p-4 text-center">
+
+<h4 class="text-danger">
+Techutsav
+</h4>
+
+<p>
+Participated in Circuit Simulation & Sudoku Competition.
+</p>
+
+<a href="image/cs.jpg"  target="_blank" class="btn btn-custom mt-3">
+<i class="bi bi-equipment"></i> View 
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="custom-card p-4 text-center">
+
+<h4 class="text-primary">
+Campusifyplus
+</h4>
+
+<p>
+EES MCQ Set
+</p>
+
+<a href="image/mcq ees.jpg"  target="_blank" class="btn btn-custom mt-3">
+<i class="bi bi-equipment"></i> View 
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+</section>
+<!-- RESUME -->
+
+<section id="Resume">
+<div class="container">
+
+<div class="section-box text-center">
+
+<h2 class="section-title">
+Resume
+</h2>
+
+<p class="lead">
+Click below to view my resume.
+</p>
+
+<!-- View Resume Button -->
+<a href="resume2.html" target="_blank" class="btn btn-custom mt-3">
+<i class="bi bi-file-earmark-person"></i> View Resume
+</a>
+
+</div>
+
+</div>
+<!-- CONTACT -->
+
+<section id="Contact">
+<div class="container">
+
+<div class="section-box">
+
+<h2 class="section-title">
+Contact Me
+</h2>
+
+<div class="text-center">
+
+<h5>
+📧 vijayalaxmikoli8@gmail.com
+</h5>
+
+<h5>
+📱 +91 9075546102
+</h5>
+
+<div class="mt-4">
+<a href="https://github.com/yourusername"
+class="btn btn-dark me-2">
+
+<i class="bi bi-github"></i>
+
+GitHub
+
+</a>
+
+<a href="https://linkedin.com/in/yourusername"
+class="btn btn-info">
+
+<i class="bi bi-linkedin"></i>
+
+LinkedIn
+
+</a>
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+</section>
+<button type="button" class="btn btn-primary btn-lg rounded-circle shadow-lg position-fixed bottom-0 end-0 m-4" id="backToTopBtn" title="Go to top" style="display: none; z-index: 9999;">
+    <i class="bi bi-arrow-up"></i>
+</button>
+<!-- WhatsApp Floating Button (Left Side) -->
+<a href="https://wa.me/919876543210" 
+   class="whatsapp-float" 
+   target="_blank"
+   title="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+</a>
+
+<style>
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    left: 20px; /* changed to left side */
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 9999;
+    transition: 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background: #1ebe5d;
+    color: white;
+}
+</style>
+<script>
+// Get the button
+let mybutton = document.getElementById("backToTopBtn");
+
+// When the user scrolls down 300px from the top of the document, show the button
+window.onscroll = function() {scrollFunction()};
+
+function scrollFunction() {
+    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        mybutton.style.display = "block";
+    } else {
+        mybutton.style.display = "none";
+    }
+}
+
+// When the user clicks on the button, scroll to the top of the document smoothly
+mybutton.addEventListener("click", function(){
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'                                                                         
+    });
+});
+
+
+</script>
+<footer>
+ vijayalaxmikoli8@gmail.com | Portfolio Website
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+</body>
+</html>
